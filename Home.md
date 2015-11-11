@@ -10,8 +10,11 @@ $ mkvirtualenv <project-name>
 $ pip install -r requirements.txt
 $ python manage.py migrate
 
+To start new apps inside djangorest
+$django-admin.py startapp users
 
 
 # Curl CALLS:
 curl -X POST -d "username=admin&password=admin" http://localhost:8000/v1/auth/login/
+
 curl -X POST http://localhost:8000/v1/auth/logout/ -H 'Authorization: Token 6da751e37e07b33f6d9fb4e002940d9235027346'
