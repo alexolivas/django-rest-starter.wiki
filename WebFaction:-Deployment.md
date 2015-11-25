@@ -1,0 +1,1 @@
+Follow the [deployment instructions](https://github.com/alexolivas/django-website-skeleton/wiki/WebFaction:-Deployment) for the django-website-skeleton project.
