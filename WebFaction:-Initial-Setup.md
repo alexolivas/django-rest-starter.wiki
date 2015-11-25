@@ -1,0 +1,1 @@
+Django-Rest projects are also Django projects, because of this I did not create a wiki specifically for the initial setup of Django-Rest project instead follow the [setup instructions](https://github.com/alexolivas/django-website-skeleton/wiki/WebFaction:-Initial-Setup) for the django-website-skeleton project.
